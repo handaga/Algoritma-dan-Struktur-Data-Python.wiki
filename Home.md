@@ -1,6 +1,8 @@
-# Welcome to the Algoritma-Struktur-Data-Python- wiki!
+# Manipulasi Angka dengan Python
 
-_Cetak miring_
+Tipe data numerik digunakan untuk menyimpan angka. Dalam python terdapat tipe data _immutable _yang berarti bahwa perubahan angka dalam tipe data numerik akan menghasilkan sebuah obyek yang baru.
 
-[Python](http://www.python.org)
+
+
+
 
