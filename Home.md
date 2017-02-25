@@ -7,7 +7,9 @@ Obyek angka diciptakan ketika sebuah angka diisikan/diberikan( _assign_ ) pada s
 `var1 = 1`
 `var2 = 10`
 
-"var1 & "var2" adalah sebuah variabel atau reference
+"var1 & "var2" adalah sebuah variabel atau reference. Reference dapat dihapus dengan menggunakan perintah *del*, bentuk perintah *del* adalah sebagai berikut:
+
+
 
 
 
