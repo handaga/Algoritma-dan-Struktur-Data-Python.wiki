@@ -20,8 +20,21 @@ Sebuah data dalam pyhton berupa object dalam paradigma OOP. Sebuah object merupa
 ```
 `X` adalah sebuah object tipe integer dengan state (value = 5 ) dan `bit_length` adalah sebuah fungsi atau method yang dimiliki oleh object tersebut untuk mengetahui jumlah bit yang digunakan untuk menyimpan angka integer tersebut. 
 
+***
+### Tipe  data ATOMIK bawaan (built-in) 
 
+Python memiliki DUA class data numerik yang digunakan untuk mengimplementasikan tipe data INTEGER (bilangan bulat)  dan FLOATING POINT (bilangan pecahan). Dalam python disebut dengan nama int dan float.  Operasi aritmatika standar, seperti + (tambah), - (kurang), * (kali), / (bagi), dan ** (pangkat) dapat diterapkan pada jenis data ini. Operasi penting lainya adalah operasi modulo (%) dan pembagian angka integer (//) (biasanya diterapkan pada angka float).  Khusus pada tipe float, operasi  pembagian dengan '/' menghasilkan angka floating point (pecahan) sedangkan operasi pembagian dengan (//) akan menghasilkan angka integer.
 
+Untuk merubah sebuah string menjadi sebuah angka integer dapat digunakan fungsi  int(s, base). Dimana s adalah string yang akan diubah menjadi angka, sedangkan base adalah basis bilangan yang digunakan untuk merubah string menjadi angka. Contoh:
 
+***
+### Tipe data COLLECTION
 
+**Ordered **
+  
+List, String, Tuple
+
+**UnOrdered**
+
+Set, Dictionary
 
