@@ -42,7 +42,22 @@ Dalam contoh di bawah ini variabel a = 10 dan b = 20
 | <= | apakah lebih kecil atau sama dengan | ( a <= b ) hasilnya True |
 
 
+## Operator Assigment 
 
+Mengubah nilai atau isi dari sebuah variabel, dalam contoh berikut a = 10 dan b = 20
+
+| Operator | Contoh |
+|----------|--------|
+| = | c = a + b, hasilnya c = 30 |
+| += | a += 10 (a = a + 10) hasilnya a = 20 |
+| -= | a -= 5 ( a = a - 5) hasilnya a = 5 |
+| *= | a *= 10 ( a = a * 10) hasilnya a = 100 |
+| /= | a /= 2 ( a = a /2) hasilnya a = 5 |
+| %= | a %= 3 ( a = a % 3) hasilnya a = 1 |
+| **= | a **= 2 ( a = a**2) hasilnya a=100 |
+| //= | a //= 3 ( a = a // 3) hasilnya a = 3|
+
+ 
 
 
 
