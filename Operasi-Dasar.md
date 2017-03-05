@@ -54,7 +54,7 @@ Mengubah nilai atau isi dari sebuah variabel, dalam contoh berikut a = 10 dan b 
 | *= | a *= 10 ( a = a * 10) hasilnya a = 100 |
 | /= | a /= 2 ( a = a /2) hasilnya a = 5 |
 | %= | a %= 3 ( a = a % 3) hasilnya a = 1 |
-| **= | a **= 2 ( a = a**2) hasilnya a=100 |
+| **= | a \*\*= 2 ( a = a \*\*2) hasilnya a=100 |
 | //= | a //= 3 ( a = a // 3) hasilnya a = 3|
 
  
